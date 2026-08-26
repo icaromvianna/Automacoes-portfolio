@@ -6,6 +6,8 @@
 
 # Automação de atendimento por e-mail utilizando \*\*n8n\*\*, \*\*Google Gemini\*\* e \*\*Gmail\*\*. 
 
+# 
+
 # O fluxo recebe uma mensagem por e-mail, aplica uma validação, envia o conteúdo para um agente de IA com contexto de atendimento, mantém memória da conversa e responde automaticamente ao e-mail.
 
 # 
@@ -18,111 +20,85 @@
 
 # 
 
-# ```text
+# \* \*\*E-mail recebido\*\*
 
-# E-mail recebido
+# \* \*\*Gmail Trigger\*\*
 
-# &#x20;     ↓
+# \* \*\*Filtro / Validação\*\*
 
-# Gmail Trigger
+# \* \*\*AI Agent\*\* (Google Gemini + Memória da conversa)
 
-# &#x20;     ↓
+# \* \*\*Resposta automática pelo Gmail\*\*
 
-# Filtro / validação
+# 
 
-# &#x20;     ↓
+# \---
 
-# AI Agent (Google Gemini + Memória da conversa)
+# 
 
-# &#x20;     ↓
+# \## 🛠️ Tecnologias
 
-# Resposta automática pelo Gmail
+# \* \*\*n8n\*\*: Orquestração de workflows
 
+# \* \*\*Gmail\*\*: Trigger de entrada e envio de resposta
 
+# \* \*\*Google Gemini\*\*: LLM para processamento do e-mail
 
-🛠️ Tecnologias
+# \* \*\*AI Agent \& Memory Buffer\*\*: Manutenção de contexto
 
-n8n (Orquestração de workflows)
+# \* \*\*Expressões n8n\*\*: Tratamento e validação de dados
 
+# 
 
+# \---
 
-Gmail (Trigger de entrada e envio de resposta)
+# 
 
+# \## 💡 O que o projeto demonstra
 
+# \* Automação end-to-end de processos com n8n
 
-Google Gemini (LLM para processamento do e-mail)
+# \* Integração nativa com serviços de e-mail (Gmail)
 
+# \* Uso de Inteligência Artificial aplicada a atendimento
 
+# \* Manutenção de histórico/contexto entre mensagens
 
-AI Agent \& Memory Buffer (Manutenção de contexto)
+# \* Tratamento e validação de dados recebidos
 
+# \* Geração de respostas automáticas personalizadas
 
+# 
 
-Expressões n8n (Tratamento e validação de dados)
+# \---
 
+# 
 
+# \## 🔒 Segurança
 
-💡 O que o projeto demonstra
+# Este repositório contém uma versão preparada para portfólio:
 
-Automação end-to-end de processos com n8n
+# \* As credenciais do Gmail e do Google Gemini foram removidas do arquivo exportado.
 
+# \* Dados de teste e \*pin data\* foram limpos antes da exportação.
 
+# \* \*\*Aviso:\*\* Nunca suba credenciais, tokens ou dados sensíveis em repositórios públicos.
 
-Integração nativa com serviços de e-mail (Gmail)
+# 
 
+# \---
 
+# 
 
-Uso de Inteligência Artificial aplicada a atendimento
+# \## 🚀 Como Importar e Usar
 
+# 1\. Abra seu painel do \*\*n8n\*\*.
 
+# 2\. Vá em \*\*Workflows\*\* → \*\*Import from File\*\*.
 
-Manutenção de histórico/contexto entre mensagens
+# 3\. Selecione o arquivo `workflow/workflow.json`.
 
+# 4\. Configure suas credenciais do \*\*Gmail\*\* e do \*\*Google Gemini\*\*.
 
-
-Tratamento e validação de dados recebidos
-
-
-
-Geração de respostas automáticas personalizadas
-
-
-
-🔒 Segurança
-
-Este repositório contém uma versão preparada para portfólio:
-
-
-
-As credenciais do Gmail e do Google Gemini foram removidas do arquivo exportado.
-
-
-
-Dados de teste e pin data foram limpos antes da exportação.
-
-
-
-Aviso: Nunca suba credenciais, tokens ou dados sensíveis em repositórios públicos.
-
-
-
-🚀 Como Importar e Usar
-
-Abra seu painel do n8n.
-
-
-
-Vá em Workflows → Import from File.
-
-
-
-Selecione o arquivo workflow/workflow.json.
-
-
-
-Configure suas credenciais do Gmail e do Google Gemini.
-
-
-
-Ajuste os filtros/prompts conforme necessário e ative o workflow.
+# 5\. Ajuste os filtros/prompts conforme necessário e ative o workflow.
 
