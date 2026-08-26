@@ -23,15 +23,15 @@ O fluxo recebe uma mensagem por e-mail, aplica uma validação, envia o conteúd
 
 ### 🛠️ Tecnologias
 
-####***n8n***: Orquestração de workflows
+#### ***n8n***: Orquestração de workflows
 
-####***Gmail***: Trigger de entrada e envio de resposta
+#### ***Gmail***: Trigger de entrada e envio de resposta
 
-####***Google Gemini***: LLM para processamento do e-mail
+#### ***Google Gemini***: LLM para processamento do e-mail
 
 * **Agente de IA & Buffer de memória**: Manutenção de contexto
 
-####***Expressões n8n***: Tratamento e validação de dados
+#### ***Expressões n8n***: Tratamento e validação de dados
 
 # 
 ## 💡 O que o projeto demonstra
