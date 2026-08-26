@@ -1,2 +1,2 @@
 # Automacoes-portfolio
-Lista de todas as automações que foram feitas em estudos e idealizadas para fins de trabalho e experiência
+Portfólio de projetos de automação, dados e inteligência artificial.
