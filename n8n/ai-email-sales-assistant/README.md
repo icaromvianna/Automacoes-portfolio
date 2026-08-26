@@ -1,66 +1,128 @@
-# AI Email Sales Assistant — n8n + Gemini + Gmail
+# \# 🤖 AI Email Sales Assistant — n8n + Gemini + Gmail
 
-## Objetivo
+# 
 
-Automação de atendimento por e-mail utilizando **n8n**, **Google Gemini** e **Gmail**.
+# \## 🎯 Objetivo
 
-O fluxo recebe uma mensagem por e-mail, aplica uma validação, envia o conteúdo para um agente de IA com contexto de atendimento, mantém memória da conversa e responde automaticamente ao e-mail.
+# Automação de atendimento por e-mail utilizando \*\*n8n\*\*, \*\*Google Gemini\*\* e \*\*Gmail\*\*. 
 
-## Fluxo
+# O fluxo recebe uma mensagem por e-mail, aplica uma validação, envia o conteúdo para um agente de IA com contexto de atendimento, mantém memória da conversa e responde automaticamente ao e-mail.
 
-```text
-E-mail recebido
-      ↓
-Gmail Trigger
-      ↓
-Filtro / validação
-      ↓
-AI Agent
-      ↓
-Google Gemini
-      ↓
-Memória da conversa
-      ↓
-Resposta automática pelo Gmail
-```
+# 
 
-## Tecnologias
+# \---
 
-- n8n
-- Gmail
-- Google Gemini
-- AI Agent
-- Memory Buffer
-- Expressões do n8n
+# 
 
-## O que o projeto demonstra
+# \## 🔄 Fluxo de Funcionamento
 
-- Automação de processos com n8n
-- Integração com serviços de e-mail
-- Uso de inteligência artificial em um fluxo automatizado
-- Manutenção de contexto entre mensagens
-- Processamento de conteúdo recebido por e-mail
-- Resposta automática baseada em IA
+# 
 
-## Segurança
+# ```text
 
-Este repositório contém uma versão preparada para portfólio.
+# E-mail recebido
 
-As credenciais do Gmail e do Google Gemini foram removidas do arquivo exportado. Ao importar o workflow no seu próprio ambiente n8n, as credenciais devem ser configuradas novamente.
+# &#x20;     ↓
 
-Também foram removidos os dados de teste/pin data que estavam presentes na exportação original.
+# Gmail Trigger
 
-> Não utilize credenciais, tokens, senhas, dados de clientes ou informações internas de empresas em repositórios públicos.
+# &#x20;     ↓
 
-## Como importar
+# Filtro / validação
 
-1. Abra o n8n.
-2. Escolha a opção de importar workflow.
-3. Selecione `workflow/workflow.json`.
-4. Configure suas próprias credenciais do Gmail.
-5. Configure sua própria credencial do Google Gemini.
-6. Revise as configurações antes de ativar o workflow.
+# &#x20;     ↓
 
-## Observação
+# AI Agent (Google Gemini + Memória da conversa)
 
-Este projeto foi organizado como demonstração técnica para portfólio. Dados de teste e credenciais não fazem parte desta versão pública.
+# &#x20;     ↓
+
+# Resposta automática pelo Gmail
+
+
+
+🛠️ Tecnologias
+
+n8n (Orquestração de workflows)
+
+
+
+Gmail (Trigger de entrada e envio de resposta)
+
+
+
+Google Gemini (LLM para processamento do e-mail)
+
+
+
+AI Agent \& Memory Buffer (Manutenção de contexto)
+
+
+
+Expressões n8n (Tratamento e validação de dados)
+
+
+
+💡 O que o projeto demonstra
+
+Automação end-to-end de processos com n8n
+
+
+
+Integração nativa com serviços de e-mail (Gmail)
+
+
+
+Uso de Inteligência Artificial aplicada a atendimento
+
+
+
+Manutenção de histórico/contexto entre mensagens
+
+
+
+Tratamento e validação de dados recebidos
+
+
+
+Geração de respostas automáticas personalizadas
+
+
+
+🔒 Segurança
+
+Este repositório contém uma versão preparada para portfólio:
+
+
+
+As credenciais do Gmail e do Google Gemini foram removidas do arquivo exportado.
+
+
+
+Dados de teste e pin data foram limpos antes da exportação.
+
+
+
+Aviso: Nunca suba credenciais, tokens ou dados sensíveis em repositórios públicos.
+
+
+
+🚀 Como Importar e Usar
+
+Abra seu painel do n8n.
+
+
+
+Vá em Workflows → Import from File.
+
+
+
+Selecione o arquivo workflow/workflow.json.
+
+
+
+Configure suas credenciais do Gmail e do Google Gemini.
+
+
+
+Ajuste os filtros/prompts conforme necessário e ative o workflow.
+
