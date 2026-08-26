@@ -1,4 +1,4 @@
-\# 🚀 Portfólio de Automação, Dados \& IA — Ícaro Vianna
+# 🚀 Portfólio de Automação, Dados \& IA — Ícaro Vianna
 
 
 
@@ -6,12 +6,11 @@ Bem-vindo ao meu repositório de projetos! Aqui centralizo minhas soluções foc
 
 
 
-\---
+---
 
 
 
-\## 📂 Estrutura do Repositório
-
+## 📂 Estrutura do Repositório
 
 
 ```text
