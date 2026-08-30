@@ -1,20 +1,10 @@
-\## 📸 Demonstração
+## 📸 Demonstração
 
+### Fluxo de Trabalho no n8n
+![Fluxo n8n](./examples/n8n-fluxo.png)
 
+### E-mail Enviado
+![E-mail Enviado](./examples/email-enviado.png)
 
-\### Fluxo de Trabalho no n8n
-
-!\[Fluxo n8n](examples/fluxo-n8n.png)
-
-
-
-\### Relatório Final Entregue por E-mail (HTML)
-
-!\[Exemplo de E-mail](examples/email-enviado.png)
-
-
-
-\### Relatório Final Entregue por E-mail (HTML)
-
-!\[Exemplo de E-mail](examples/email-resposta.png)
-
+### Resposta do Relatório
+![E-mail Resposta](./examples/email-resposta.png)
