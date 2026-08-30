@@ -8,17 +8,13 @@ O fluxo recebe uma mensagem por e-mail, aplica uma validação, envia o conteúd
 # 
 
 ### 🔄 Fluxo de Funcionamento
-
-***E-mail recebido***
-
-***Gmail Trigger***
-
-***Filtro / Validação***
-
-***AI Agent*** (Google Gemini + Memória da conversa)
-
-***Resposta automática pelo Gmail***
-
+```mermaid
+graph TD
+   A[E-mail recebido] --> B[Gmail Trigger]
+   B --> C[Filtro / Validação]
+   C --> D[AI Agent - Google Gemini + Memória da conversa]
+   D --> E[Envio de E-mail HTML - Gmail]
+```
 # 
 
 ### 🛠️ Tecnologias
